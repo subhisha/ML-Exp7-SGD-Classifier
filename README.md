@@ -153,7 +153,7 @@ print("Prediction for new student 2 (0 = Not Placed, 1 = Placed):", y_prednew2[0
 ```
 
 ## Output:
-![prediction of iris species using SGD Classifier](sam.png)
+
 <img width="740" height="632" alt="Screenshot 2026-11-29 123014" src="https://github.com/user-attachments/assets/53ce04d2-1937-4f8f-9abc-54e6b8bff826" />
 <img width="752" height="721" alt="Screenshot 2026-11-29 123028" src="https://github.com/user-attachments/assets/1ee1f5a1-3d5c-4da9-bb18-e461d4004a9d" />
 <img width="745" height="527" alt="Screenshot 2026-11-29 123037" src="https://github.com/user-attachments/assets/1b681599-db3f-47ab-a0b9-69ac67c0cddc" />
